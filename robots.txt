@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voicmnca.github.io/vin-check-guide-021/sitemap.xml
